@@ -30,5 +30,7 @@ Base class for all entities.
 ## Example
 ```
 Entity* object = new Entity();
-
+object->name = "cool name";
+player->transform.position = vec3(360, 600, 0);
+player->AddComponent<SpriteRenderer>().sprite = "sprite.png";
 ```
