@@ -28,7 +28,7 @@ Base class for everything attached to Entity.
 | `WindowResized(int w, int h)` | Window resized |
 
 ## Example
-```
+```c++
 #include "../Component.h"
 #include "../Entity.h"
 #include <iostream>
