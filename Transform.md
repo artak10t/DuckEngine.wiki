@@ -27,11 +27,7 @@ Every Entity has a Transform which is used to store and manipulate the position,
 ## Example
 ```c++
 Entity* parent = new Entity();
-parent->name = "parent";
-
 Entity* object = new Entity();
-object->name = "object";
-
 parent->transform.position = vec3(360, 600, 0);
 object->transform.parent = &parent->transform;
 object->transform.localPosition = vec3(400, 0, 0);
