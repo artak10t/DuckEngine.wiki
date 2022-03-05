@@ -26,3 +26,9 @@ Base class for all entities.
 | Name | Description |
 | --- | --- |
 | `vector<Entity*> gameObjects` | All existing game objects |
+
+## Example
+```
+Entity* object = new Entity();
+
+```
