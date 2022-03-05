@@ -18,7 +18,7 @@ Base class for all entities.
 | Name | Return | Description |
 | --- | --- | --- |
 | `AddComponent<Component>()` | `*Component` | Adds new component to the entity |
-| `GetComponent<Component>()` | `*Component` | Gets the attached component or returns nullptr |
+| `GetComponent<Component>()` | `*Component` | Gets the attached component or returns NULL |
 | `RemoveComponent<Component>()` | `None` | Remove the component from the entity |
 | `Destroy()` | `None` | Removes the entity from scene |
 
