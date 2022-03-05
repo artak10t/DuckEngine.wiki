@@ -25,9 +25,7 @@ Every Entity has a Transform which is used to store and manipulate the position,
 | `Right()` | `vec3` | Returns normalized local right vector |
 
 ## Example
-```
-## Example
-```
+```c++
 Entity* parent = new Entity();
 parent->name = "parent";
 
