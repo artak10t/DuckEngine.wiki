@@ -4,8 +4,10 @@ The engine uses Entity Component System. Each entity (gameobject) has list of co
 Getting Started
 <details><summary>Create new Entity</summary>
 <p>
+
 ```
 Entity* object = new Entity();
 ```
+
 </p>
 </details>
