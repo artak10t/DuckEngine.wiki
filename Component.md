@@ -3,24 +3,26 @@ Base class for everything attached to Entity.
 ## Constructors
 | Name | Description |
 | --- | --- |
-| `Component(Entity* gameObject)` | Creates component and assigns parent, to attach component use Entity->AddComponent<Component>() |
+| `Component(Entity* gameObject)` | Creates component and with pointer to parent |
 
 ## Properties
 | Name | Description |
 | --- | --- |
-| `string name` | The name of the object |
-| `bool isActive` | Activates/Deactivates the Entity, depending on the given true or false value |
-| `Transform transform` | The Transform attached to the Entity. Controls position, rotation, scale, and attached parent |
+| `Entity* gameObject` | Entity that the component is attached to |
 
-## Public Methods
-| Name | Return | Description |
-| --- | --- | --- |
-| `AddComponent<Component>()` | `*Component` | Adds new component to the entity |
-| `GetComponent<Component>()` | `*Component` | Gets the attached component or returns NULL |
-| `RemoveComponent<Component>()` | `None` | Remove the component from the entity |
-| `Destroy()` | `None` | Removes the entity from scene |
-
-## Static Properties
+## Messages
 | Name | Description |
 | --- | --- |
-| `vector<Entity*> gameObjects` | All existing game objects |
+| `Start()` | Being called at the start of the game |
+| `Update()` | Being called at every frame |
+| `Draw()` | Being called at every frame, use it for drawing only |
+| `OnDestroy()` | Being called after entity has been destroyed |
+| `KeyPressed(int key)` | Key pressed |
+| `KeyReleased(int key)` | Key released |
+| `MouseMoved(int x, int y)` | Mouse moved |
+| `MouseDragged(int x, int y, int button)` | Mouse dragged |
+| `MousePressed(int x, int y, int button)` | Mouse pressed |
+| `MouseReleased(int x, int y, int button)` | Mouse released |
+| `MouseEntered(int x, int y)` | Mouse entered |
+| `MouseExited(int x, int y)` | Mouse exited |
+| `WindowResized(int w, int h)` | Window resized |
