@@ -28,7 +28,7 @@ Base class for all entities.
 | `vector<Entity*> gameObjects` | All existing game objects |
 
 ## Example
-```
+```c++
 Entity* object = new Entity();
 object->name = "cool name";
 player->transform.position = vec3(360, 600, 0);
