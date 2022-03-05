@@ -19,3 +19,30 @@ object->AddComponent<SpriteRenderer>().sprite = "sprite.png";
 ```c++
 object->Destroy();
 ```
+
+## Component
+We can also create custom components and add them to the object.
+
+**Custom Component**
+```c++
+#include "../Component.h"
+#include "../Entity.h"
+
+class CustomComponent : public Component
+{
+public:
+	using Component::Component;
+
+	void Start(){
+
+        }
+
+        void Update(){
+
+        }
+
+	void Draw(){
+
+        }
+};
+```
