@@ -1,10 +1,11 @@
 The engine uses Entity Component System. Each entity (gameobject) has list of components which control functionality of it.
+
 ```mermaid
 graph TD;
-   A-->B;
-   A-->C;
-   B-->D;
-   C-->D;
+    A-->B;
+    A-->C;
+    B-->D;
+    C-->D;
 ```
 
 # Getting Started
