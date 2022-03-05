@@ -16,5 +16,5 @@ Base class for all entities.
 | Name | Return | Description |
 | --- | --- | --- |
 | `AddComponent<Component>()` | `*Component` | Adds new component to the entity |
-| `GetComponent<Component>()` | `*Component` | Gets the attached component from the object, if components doesn't exist returns nullptr |
+| `GetComponent<Component>()` | `*Component` | Gets the attached  |
 | `RemoveComponent<Component>()` | `None` | Remove the component from the entity |
