@@ -23,3 +23,18 @@ Every Entity has a Transform which is used to store and manipulate the position,
 | `Matrix4()` | `mat4` | Calculates and returns matrix from local space into world space |
 | `Up()` | `vec3` | Returns normalized local up vector |
 | `Right()` | `vec3` | Returns normalized local right vector |
+
+## Example
+```
+## Example
+```
+Entity* parent = new Entity();
+parent->name = "parent";
+
+Entity* object = new Entity();
+object->name = "object";
+
+parent->transform.position = vec3(360, 600, 0);
+object->transform.parent = &parent->transform;
+object->transform.localPosition = vec3(400, 0, 0);
+```
