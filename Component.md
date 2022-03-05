@@ -26,3 +26,8 @@ Base class for everything attached to Entity.
 | `MouseEntered(int x, int y)` | Mouse entered |
 | `MouseExited(int x, int y)` | Mouse exited |
 | `WindowResized(int w, int h)` | Window resized |
+
+## Example
+```
+
+```
