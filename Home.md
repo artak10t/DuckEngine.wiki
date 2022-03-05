@@ -1,9 +1,9 @@
-The engine uses Entity Component System. Each entity (gameobject) has list of components which control functionality of it.
+The engine uses Entity Component System. Each entity has list of components which control functionality of it.
 
 # Getting Started
 
 ## Entity
-First we need to create the entities (gameobjects). All entities are stored inside static vector gameObjects in engine/Entity.h file.
+First we need to create the entities. All entities are stored inside static vector gameObjects in engine/Entity.h file.
 
 > Each entity has several main fields - _string name, bool isActive, Transform transform._
 
