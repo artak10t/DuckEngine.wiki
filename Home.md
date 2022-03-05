@@ -8,6 +8,11 @@ First we need to create the entities (gameobjects). All entities are stored insi
 Entity* object = new Entity();
 ```
 
+**Add Component to the Entity**
+```c++
+object->AddComponent<SpriteRenderer>().sprite = "sprite.png";
+```
+
 **Delete the Entity**
 ```c++
 object->Destroy();
