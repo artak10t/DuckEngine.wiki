@@ -3,7 +3,7 @@ The engine uses Entity Component System. Each entity (gameobject) has list of co
 # Getting Started
 
 ## Entity
-First we need to create the entities (gameobjects). All entities are stored inside static vector gameObjects in Entity.h file.
+First we need to create the entities (gameobjects). All entities are stored inside static vector gameObjects in engine/Entity.h file.
 
 > Each entity consist of 3 main fields - _string name, bool isActive, Transform transform._
 
@@ -23,7 +23,7 @@ object->Destroy();
 ```
 
 ## Component
-We can also create custom components and add them to the object.
+All default components can be found inside engine/components. We can also create custom components and add them to the object.
 
 **Custom Component**
 ```c++
