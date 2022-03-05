@@ -4,6 +4,8 @@ Base class for all entities.
 | Name | Description |
 | --- | --- |
 | `Entity()` | Creates a new game object and adds to scene |
+| `Entity(string name)` | Creates a new game object and adds to scene |
+| `Entity(string name, vec3 position, float rotation, vec3 scale)` | Creates a new game object and adds to scene |
 
 ## Properties
 | Name | Description |
