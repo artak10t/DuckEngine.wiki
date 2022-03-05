@@ -13,7 +13,7 @@ Base class for everything attached to Entity.
 ## Messages
 | Name | Description |
 | --- | --- |
-| `Start()` | Being called at the start of the game |
+| `Start()` | Being called when the component has been attached to entity |
 | `Update()` | Being called at every frame |
 | `Draw()` | Being called at every frame, use it for drawing only |
 | `OnDestroy()` | Being called after entity has been destroyed |
