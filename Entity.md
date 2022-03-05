@@ -1,1 +1,1 @@
-ett
+Base class for all entities.
