@@ -19,3 +19,8 @@ Base class for all entities.
 | `GetComponent<Component>()` | `*Component` | Gets the attached component or returns nullptr |
 | `RemoveComponent<Component>()` | `None` | Remove the component from the entity |
 | `Destroy()` | `None` | Removes the entity from scene |
+
+## Static Properties
+| Name | Description |
+| --- | --- |
+| `vector<Entity*> gameObjects` | All existing game objects |
