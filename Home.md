@@ -1,6 +1,7 @@
 The engine uses Entity Component System. Each entity has list of components which control functionality of it.
 
 # Getting Started
+The entry point of the engine is void ofApp::setup() method inside ofApp.cpp.
 
 ## Entity
 First we need to create the entities. All entities are stored inside static vector gameObjects in engine/Entity.h file.
