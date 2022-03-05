@@ -15,4 +15,6 @@ Base class for all entities.
 ## Public Methods
 | Name | Return | Description |
 | --- | --- | --- |
-| `AddComponent<Component>()` | `*Component` | Adds new component to the entity. |
+| `AddComponent<Component>()` | `*Component` | Adds new component to the entity |
+| `GetComponent<Component>()` | `*Component` | Gets the attached component from the object, if components doesn't exist returns nullptr |
+| `RemoveComponent<Component>()` | `None` | Remove the component from the entity |
