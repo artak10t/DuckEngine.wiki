@@ -1,5 +1,11 @@
 Every Entity has a Transform which is used to store and manipulate the position, rotation and scale of the object. Every Transform can have a parent, which allows you to apply position, rotation and scale hierarchically.
 
+## Constructors
+| Name | Description |
+| --- | --- |
+| `Transform()` | Creates a new transform with default values of zero |
+| `Transform(vec3 position, float rotation, vec3 scale)` | Creates a new transform with the given values |
+
 ## Properties
 | Name | Description |
 | --- | --- |
