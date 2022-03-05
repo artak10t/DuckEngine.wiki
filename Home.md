@@ -5,7 +5,7 @@ The engine uses Entity Component System. Each entity (gameobject) has list of co
 ## Entity
 First we need to create the entities (gameobjects). All entities are stored inside static vector gameObjects in Entity.h file.
 
-**Each entity consist of 3 main fields**
+> Each entity consist of 3 main fields
 
 _string name, bool isActive, Transform transform._
 
