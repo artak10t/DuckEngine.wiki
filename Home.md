@@ -5,7 +5,7 @@ Getting Started
 <details><summary>Create new Entity</summary>
 <p>
 
-```
+```c++
 Entity* object = new Entity();
 ```
 
