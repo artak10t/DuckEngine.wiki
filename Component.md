@@ -29,5 +29,37 @@ Base class for everything attached to Entity.
 
 ## Example
 ```
+#include "../Component.h"
+#include "../Entity.h"
+#include <iostream>
 
+class CustomComponent : public Component
+{
+public:
+	using Component::Component;
+
+	bool fKeyPressed;
+
+        void Start(){
+                fKeyPressed = false;
+        }
+
+        void Update(){
+                if (fKeyPressed){
+                        std::cout << "You are holding 'f' key" << std::endl;
+                }
+        }
+
+	void KeyPressed(int key){
+        	if (key == 'f'){
+			fKeyPressed = true;
+		}
+        }
+
+	void KeyReleased(int key){
+        	if (key == 'f'){
+			fKeyPressed = false;
+		}
+        }
+};
 ```
