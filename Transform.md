@@ -21,7 +21,8 @@ Every Entity has a Transform which is used to store and manipulate the position,
 | Name | Return | Description |
 | --- | --- | --- |
 | `Matrix4()` | `mat4` | Calculates and returns matrix from local space into world space |
-| `LookAt(vec3 target)` | `None` | Rotates in a such way that object faces the target |
+| `LookAt(vec3 target)` | `None` | Rotates to face the target |
+| `LookAt(vec3 target, float deltaTime)` | `None` | Rotates using linear interpolation to face the target |
 | `Up()` | `vec3` | Returns normalized local up vector |
 | `Right()` | `vec3` | Returns normalized local right vector |
 
