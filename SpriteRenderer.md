@@ -1,4 +1,5 @@
 Renders a Sprite for 2D graphics.
+
 **THE SPRITE LOCATIONS ARE RELATIVE TO bin/data**
 
 ## Properties
