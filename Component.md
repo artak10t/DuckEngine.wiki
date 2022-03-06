@@ -29,6 +29,7 @@ Base class for everything attached to Entity.
 
 ## Example
 ```c++
+#pragma once
 #include "../Component.h"
 #include "../Entity.h"
 #include <iostream>
