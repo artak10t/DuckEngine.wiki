@@ -22,10 +22,10 @@ Base class for all entities.
 | `RemoveComponent<Component>()` | `None` | Remove the component from the entity |
 | `Destroy()` | `None` | Removes the entity from scene |
 
-## Static Properties
-| Name | Description |
-| --- | --- |
-| `vector<Entity*> gameObjects` | All existing game objects |
+## Static Methods
+| Name | Return | Description |
+| --- | --- | --- |
+| `Clear()` | `None` | Deletes all the existing entities |
 
 ## Example
 ```c++
