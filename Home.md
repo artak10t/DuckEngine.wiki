@@ -29,6 +29,7 @@ All default components can be found inside engine/components. We can also create
 
 **Custom Component**
 ```c++
+#pragma once
 #include "../Component.h"
 #include "../Entity.h"
 
