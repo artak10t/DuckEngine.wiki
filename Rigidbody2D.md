@@ -1,4 +1,4 @@
-Adds 2d physics to solid objects.
+Adds 2D physics to solid objects.
 
 ## Properties
 | Name | Description |
