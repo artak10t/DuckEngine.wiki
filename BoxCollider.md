@@ -4,7 +4,7 @@ BoxCollider component, used for collision detection.
 | Name | Description |
 | --- | --- |
 | `AABB aabb` | Axis Aligned Bounding Box |
-| `bool debugOverlap` | If on, draws collider box in red |
+| `bool debugOverlap` | If true, draws collider box in red |
 
 ## Public Methods
 | Name | Return | Description |
