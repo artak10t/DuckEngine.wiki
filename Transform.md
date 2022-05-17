@@ -11,20 +11,19 @@ Every Entity has a Transform which is used to store and manipulate the position,
 | --- | --- |
 | `Transform* parent` | The attached parent, can be NULL |
 | `vec3 position` | The global position |
-| `float rotation` | The global rotation |
+| `vec3 rotation` | The global rotation |
 | `vec3 scale` | The global scale |
 | `vec3 localPosition` | The local position relative to parent |
-| `float localRotation` | The local rotation relative to parent |
+| `vec3 localRotation` | The local rotation relative to parent |
 | `vec3 localScale` | The local scale relative to parent |
 
 ## Public Methods
 | Name | Return | Description |
 | --- | --- | --- |
 | `Matrix4()` | `mat4` | Calculates and returns matrix from local space into world space |
-| `LookAt(vec3 target)` | `None` | Rotates to face the target |
-| `LookAt(vec3 target, float deltaTime)` | `None` | Rotates using linear interpolation to face the target |
 | `Up()` | `vec3` | Returns normalized local up vector |
 | `Right()` | `vec3` | Returns normalized local right vector |
+| `Forward()` | `vec3` | Returns normalized local forward vector |
 
 ## Example
 ```c++
