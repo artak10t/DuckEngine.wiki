@@ -1,4 +1,4 @@
-BoxCollider component, used for collision detection.
+3D BoxCollider component, used for collision detection.
 
 ## Properties
 | Name | Description |
