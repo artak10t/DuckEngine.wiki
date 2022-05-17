@@ -5,7 +5,6 @@ Adds 2D physics to solid objects.
 | --- | --- |
 | `float drag` | Drag factor |
 | `float mass` | Mass of the object |
-| `vec3 gravityForce` | The gravity force, default is 9.8 in y direction |
 | `vec3 velocity` | The current velocity |
 | `vec3 acceleration` | The current acceleration |
 
