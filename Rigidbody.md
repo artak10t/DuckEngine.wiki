@@ -23,4 +23,5 @@ Adds 3D physics to solid objects.
 ```c++
 Rigidbody* rigidbody = gameObject->AddComponent<Rigidbody>();
 rigidbody->AddForce(gameObject->transform.Up() * 100);
+rigidbody->AddTorque(vec3(0, 10, 0));
 ```
